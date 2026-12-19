@@ -1,0 +1,8 @@
+[
+  {"order_id":"A001","user_id":"u01","product":"蓝牙耳机","purchased_on":"2026-05-12","shipping":"已签收"},
+  {"order_id":"A002","user_id":"u01","product":"机械键盘","purchased_on":"2026-12-16","shipping":"运输中"},
+  {"order_id":"A003","user_id":"u01","product":"充电器","purchased_on":"2026-12-18","shipping":"待发货"},
+  {"order_id":"B001","user_id":"u02","product":"蓝牙耳机","purchased_on":"2025-02-08","shipping":"已签收"},
+  {"order_id":"B002","user_id":"u02","product":"无线鼠标","purchased_on":"2026-12-15","shipping":"运输中"},
+  {"order_id":"B003","user_id":"u02","product":"显示器","purchased_on":"2026-12-18","shipping":"待发货"}
+]
